@@ -77,6 +77,11 @@ flowchart TD
 - [ ] TestFlight — beta distribution, internal vs external testers, feedback
 - [ ] App Store submission — versioning, release notes, phased release
 
+> **Resources:**
+> [Fastlane Getting Started](https://docs.fastlane.tools/getting-started/ios/setup/) ·
+> [Xcode Cloud — Apple Docs](https://developer.apple.com/documentation/xcode/getting-started-with-xcode-cloud) ·
+> [GitHub Actions for iOS](https://docs.github.com/en/actions/use-cases-and-examples/deploying/installing-an-apple-certificate-on-macos-runners-for-xcode-development)
+
 ---
 
 ## Advanced Swift
@@ -85,6 +90,11 @@ flowchart TD
 - [ ] Result builders — `@resultBuilder`, use cases (SwiftUI `ViewBuilder`, custom DSLs)
 - [ ] Swift 6 strict concurrency — complete concurrency checking, migration strategies, `Sendable` enforcement
 
+> **Resources:**
+> [Swift Macros — SwiftLee](https://www.avanderlee.com/swift/macros/) ·
+> [Result Builders — Swift by Sundell](https://www.swiftbysundell.com/articles/deep-dive-into-swift-function-builders/) ·
+> [Swift 6 Migration — SwiftLee](https://www.avanderlee.com/concurrency/swift-6-migrating-xcode-projects-packages/)
+
 ---
 
 ## Persistence Advanced
@@ -92,6 +102,9 @@ flowchart TD
 - [ ] SwiftData advanced — `@Relationship`, `FetchDescriptor`, `SortDescriptor`, `#Predicate`
 - [ ] SwiftData migrations — `VersionedSchema`, `MigrationStage`
 - [ ] SwiftData performance — lazy loading, batch fetching, background contexts
+
+> **Resources:**
+> [SwiftData — Apple Docs](https://developer.apple.com/documentation/swiftdata)
 
 ---
 
@@ -106,6 +119,13 @@ flowchart TD
 - [ ] App Extensions — WidgetKit, Share Extension, Action Extension, Notification Content Extension
 - [ ] Deep Linking — custom URL schemes, Universal Links, `NSUserActivity`
 
+> **Resources:**
+> [Core ML — Apple Docs](https://developer.apple.com/documentation/CoreML/integrating-a-core-ml-model-into-your-app) ·
+> [ARKit — Apple Docs](https://developer.apple.com/documentation/arkit/arkit-in-ios) ·
+> [WidgetKit — Apple Docs](https://developer.apple.com/documentation/widgetkit/creating-a-widget-extension) ·
+> [Universal Links — Apple Docs](https://developer.apple.com/documentation/xcode/supporting-universal-links-in-your-app) ·
+> [What is Long Polling?](https://www.pubnub.com/guides/long-polling/)
+
 ---
 
 ## Accessibility
@@ -118,6 +138,11 @@ flowchart TD
 - [ ] Accessibility audits — Accessibility Inspector in Xcode
 - [ ] Voice Control support
 
+> **Resources:**
+> [Accessibility Checklist — Hacking with Swift](https://www.hackingwithswift.com/articles/91/checklist-how-to-make-your-ios-app-more-accessible) ·
+> [WCAG 2.1 Mobile — W3C](https://www.w3.org/WAI/standards-guidelines/mobile/) ·
+> [Accessibility — Apple Docs](https://developer.apple.com/accessibility/)
+
 ---
 
 ## Localization
@@ -128,6 +153,9 @@ flowchart TD
 - [ ] Plural handling — `stringsdict`, String Catalog pluralization rules
 - [ ] Testing localization — scheme language overrides, pseudolanguages
 
+> **Resources:**
+> [Discover String Catalogs — WWDC 2023](https://developer.apple.com/videos/play/wwdc2023/10155/)
+
 ---
 
 ## System Design
@@ -135,6 +163,11 @@ flowchart TD
 - [ ] iOS system design interviews — offline-first apps, feed pagination, image caching, real-time sync
 - [ ] Build time optimization — modularization, parallel compilation, explicit modules, derived data caching
 - [ ] Large codebase modular architecture — feature modules, shared framework layers, public/internal/private API boundaries, avoiding circular dependencies
+
+> **Resources:**
+> [System Design Interview for iOS — Medium](https://medium.com/@akash.verma272/system-design-interview-for-ios-application-412bccb9705d) ·
+> [iOS System Design — YouTube](https://www.youtube.com/watch?v=UBmT1XUw2Dk) ·
+> [Leetcode Patterns — YouTube](https://www.youtube.com/watch?v=uCwqp5CKPSU)
 
 ---
 

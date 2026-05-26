@@ -81,6 +81,15 @@ flowchart TD
 - [ ] Property wrappers — `@State`, `@Binding`, `@ObservedObject`, custom wrappers
 - [ ] DRY, WET, KISS, YAGNI principles
 
+> **Resources:**
+> [POP Part 1 — Habr](https://habr.com/ru/articles/473798/) ·
+> [Generics Part 2 — Habr](https://habr.com/en/companies/otus/articles/463789/) ·
+> [Generic Type Constraints — Swift by Sundell](https://www.swiftbysundell.com/articles/using-generic-type-constraints-in-swift-4/) ·
+> [Closures — SwiftLee](https://www.avanderlee.com/swift/trailing-escaping-closures/) ·
+> [Opaque & Boxed Types — Swift Book](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/opaquetypes/) ·
+> [Property Wrappers — Swift by Sundell](https://www.swiftbysundell.com/articles/property-wrappers-in-swift/) ·
+> [KISS, DRY, YAGNI — Habr](https://habr.com/en/companies/itelma/articles/546372/)
+
 ---
 
 ## Networking
@@ -92,6 +101,12 @@ flowchart TD
 - [ ] JSON parsing with `Codable` / `Decodable` / `Encodable`
 - [ ] Error handling — response validation, network errors
 
+> **Resources:**
+> [URLSession Async/Await — SwiftLee](https://www.avanderlee.com/concurrency/urlsession-async-await-network-requests-in-swift/) ·
+> [Codable Cheat Sheet — Hacking with Swift](https://www.hackingwithswift.com/articles/119/codable-cheat-sheet) ·
+> [Generic Networking APIs — Swift by Sundell](https://www.swiftbysundell.com/articles/creating-generic-networking-apis-in-swift/) ·
+> [NetworkKit — GitHub](https://github.com/ilkerulusoy/NetworkKit)
+
 ---
 
 ## UI
@@ -101,6 +116,17 @@ flowchart TD
 - [ ] SwiftUI fundamentals — `View`, `VStack`, `HStack`, `ZStack`, `List`, `NavigationStack`
 - [ ] SwiftUI state management — `@State`, `@Binding`, `@ObservedObject`, `@EnvironmentObject`
 - [ ] SwiftUI modifiers and view composition
+- [ ] SwiftUI view lifecycle — `onAppear`, `.task`, `onDisappear`
+
+> **Resources:**
+> [Frame & Bounds — YouTube](https://www.youtube.com/watch?v=pLXwrbdU7eI) ·
+> [Frame vs Bounds — Medium](https://vmityuklyaev.medium.com/различие-frame-и-bounds-в-ios-frame-vs-bounds-in-ios-4e5aee5ed477) ·
+> [Content Hugging & Compression — Medium](https://abhimuralidharan.medium.com/ios-content-hugging-and-content-compression-resistance-priorities-476fb5828ef) ·
+> [SwiftUI Уроки Часть 1 — Habr](https://habr.com/ru/articles/796029/) ·
+> [SwiftUI View Lifecycle — Swift by Sundell](https://www.swiftbysundell.com/articles/the-lifecycle-and-semantics-of-a-swiftui-view/) ·
+> [Lifecycle Methods in SwiftUI](https://medium.com/better-programming/view-life-cycle-methods-in-swiftui-b7fa9f0e8dfb) ·
+> [Thinking in SwiftUI — objc.io](https://www.objc.io/books/thinking-in-swiftui/) ·
+> [SwiftUI Interview Questions — GitHub](https://github.com/shobhakartiwari/SwiftUI-Interview-Questions)
 
 ---
 
@@ -110,12 +136,23 @@ flowchart TD
 - [ ] Stack vs Heap — allocation, lifetime
 - [ ] ARC basics — strong, weak, unowned references
 
+> **Resources:**
+> [Value Types and Reference Types — Vadim Bulavin](https://www.vadimbulavin.com/value-types-and-reference-types-in-swift/) ·
+> [Memory in Swift 0 to 1 — Habr](https://habr.com/en/companies/hh/articles/546856/) ·
+> [ARC: Strong, Weak, Unowned — Vadim Bulavin](https://www.vadimbulavin.com/swift-memory-management-arc-strong-weak-and-unowned/)
+
 ---
 
 ## Architecture Intro
 
 - [ ] MVC (Model-View-Controller) — iOS default, strengths and weaknesses
 - [ ] MVVM (Model-View-ViewModel) — data binding, separation of concerns
+
+> **Resources:**
+> [Архитектурные паттерны в iOS — Badoo](https://habr.com/ru/companies/badoo/articles/281162/) ·
+> [MV(X) Patterns — Habr](https://habr.com/ru/companies/croc/articles/549590/) ·
+> [Охота на мифический MVC — Habr](https://habr.com/ru/articles/321050/) ·
+> [Stop using MVVM for SwiftUI — Apple Forums](https://developer.apple.com/forums/thread/699003)
 
 ---
 
@@ -125,6 +162,12 @@ flowchart TD
 - [ ] File system — Documents, Caches, Temporary directories, `FileManager`
 - [ ] Core Data basics — `NSManagedObject`, `NSManagedObjectContext`, fetch requests
 
+> **Resources:**
+> [Как хранить данные в iOS — Habr](https://habr.com/en/companies/redmadrobot/articles/730316/) ·
+> [Keychain Data Protection — Apple](https://support.apple.com/en-kz/guide/security/secb0694df1a/web) ·
+> [Restricting Keychain Item Accessibility — Apple Docs](https://developer.apple.com/documentation/security/restricting-keychain-item-accessibility) ·
+> [Data Persistence in iOS — iOS App Templates](https://iosapptemplates.com/blog/ios-development/data-persistence-ios-swift)
+
 ---
 
 ## Testing Basics
@@ -133,6 +176,11 @@ flowchart TD
 - [ ] Unit tests — structure, naming conventions
 - [ ] Test definitions — test target, test class, test method
 - [ ] Given-When-Then pattern (AAA: Arrange-Act-Assert)
+
+> **Resources:**
+> [Unit Testing in Swift — Medium](https://blorenzop.medium.com/swift-unit-tets-530a8d271f4d) ·
+> [Test Definitions — Uncle Bob](https://blog.cleancoder.com/uncle-bob/2017/05/05/TestDefinitions.html) ·
+> [Podlodka #83 — TDD](https://soundcloud.com/podlodka/podlodka-11-tdd)
 
 ---
 

@@ -101,6 +101,19 @@ flowchart TD
 - [ ] Hash and collisions — how `Hashable` works, collision strategies
 - [ ] `OrderedSet` and `OrderedDictionary` (Swift Collections package)
 - [ ] Unsafe Swift — `UnsafePointer`, `UnsafeMutableBufferPointer`, `withUnsafeBytes`
+- [ ] Method Swizzling in Swift
+
+> **Resources:**
+> [Introduction to Swift Metatypes — Medium](https://medium.com/swiftcraft/introduction-to-swift-metatypes-21949842d7a) ·
+> [What's .Type and .self — SwiftRocks](https://swiftrocks.com/whats-type-and-self-swift-metatypes.html) ·
+> [Metatypes in Swift — Kodeco](https://www.kodeco.com/books/swift-cookbook/v1.0/chapters/7-metatypes-in-swift) ·
+> [Swift Metatypes — HolySwift](https://holyswift.app/how-to-use-metatypes-in-swift/) ·
+> [Что означают A.Type и A.self — Habr Q&A](https://qna.habr.com/q/468113) ·
+> [Understanding @inlinable — SwiftRocks](https://swiftrocks.com/understanding-inlinable-in-swift) ·
+> [Inlinable Optimization — YouTube](https://www.youtube.com/watch?v=qJR4ypzmDAg) ·
+> [How Hashable Works — SwiftRocks](https://swiftrocks.com/how-hashable-works-in-swift) ·
+> [Unsafe Swift — objc.io](https://www.objc.io/blog/2018/01/30/opaque-vs-unsafe-pointers/) ·
+> [Method Swizzling in Swift — Guardsquare](https://www.guardsquare.com/blog/swift-native-method-swizzling)
 
 ---
 
@@ -112,6 +125,15 @@ flowchart TD
 - [ ] Existential container — how `any Protocol` is stored in memory (value buffer, witness table pointers)
 - [ ] Memory Layout — `MemoryLayout<T>.size`, `.stride`, `.alignment`
 
+> **Resources:**
+> [Как устроен счетчик ссылок — Habr](https://habr.com/ru/companies/vivid_money/articles/592599/#weak_and_side_table) ·
+> [Память в Swift от 0 до 1 — Habr](https://habr.com/en/companies/hh/articles/546856/) ·
+> [Управление памятью в Swift — Habr](https://habr.com/ru/articles/592385/) ·
+> [Управление памятью — Swiftme](https://swiftme.ru/upravlenie-pamyatyu-v-swift-8281/) ·
+> [Exploring Swift Memory Layout — Mike Ash — YouTube](https://www.youtube.com/watch?v=ERYNyrfXjlg) ·
+> [Swift Memory Layout Part II — Mike Ash](https://www.mikeash.com/pyblog/friday-qa-2014-08-01-exploring-swift-memory-layout-part-ii.html) ·
+> [Memory Management of Value Types — SwiftRocks](https://swiftrocks.com/memory-management-and-performance-of-value-types)
+
 ---
 
 ## Architecture Patterns
@@ -122,6 +144,19 @@ flowchart TD
 - [ ] Unidirectional Data Flow — Redux-style state management
 - [ ] The Composable Architecture (TCA) — `Store`, `Reducer`, `Effect`
 - [ ] Modular Architecture — feature modules, shared modules, dependency graph
+
+> **Resources:**
+> [Архитектурные паттерны в iOS — Habr](https://habr.com/ru/companies/croc/articles/549590/) ·
+> [Clean Architecture — Habr](https://habr.com/ru/companies/croc/articles/560674/) ·
+> [Clean Swift — Habr](https://habr.com/ru/articles/453986/) ·
+> [Clean Architecture — Uncle Bob](https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html) ·
+> [Clean Architecture and MVVM on iOS — OLX Tech](https://tech.olx.com/clean-architecture-and-mvvm-on-ios-c9d167d9f5b3) ·
+> [Clean Architecture + MVVM — Habr](https://habr.com/ru/articles/808923/) ·
+> [VIPER — objc.io](https://www.objc.io/issues/13-architecture/viper/) ·
+> [Unidirectional Data Flow — Realm Academy](https://academy.realm.io/posts/benji-encz-unidirectional-data-flow-swift/) ·
+> [TCA — Point-Free Tutorials](https://pointfreeco.github.io/swift-composable-architecture/1.9.0/tutorials/meetcomposablearchitecture/) ·
+> [SOA в iOS — YouTube](https://www.youtube.com/watch?v=_kPz7MrejPA) ·
+> [Advanced iOS App Architecture — Kodeco](https://www.kodeco.com/books/advanced-ios-app-architecture)
 
 ---
 
@@ -141,12 +176,30 @@ flowchart TD
 - [ ] `deinit` and threading — which thread calls it and why it matters
 - [ ] Safe access to global shared state — patterns and anti-patterns
 
+> **Resources:**
+> [Swift Actors — Swift by Sundell](https://www.swiftbysundell.com/articles/swift-actors/) ·
+> [Sendable Protocol — SwiftLee](https://www.avanderlee.com/swift/sendable-protocol-closures/) ·
+> [Task and TaskGroup — Hacking with Swift](https://www.hackingwithswift.com/quick-start/concurrency/what-are-tasks-and-task-groups) ·
+> [Thread Safety in Swift — SwiftRocks](https://swiftrocks.com/thread-safety-in-swift) ·
+> [GCD Serial Queue In Depth — Medium](https://shchukin-alex.medium.com/gcd-primitives-in-depth-serial-queue-c255cf98cf55) ·
+> [Semaphores in Swift — Medium](https://medium.com/@roykronenfeld/semaphores-in-swift-e296ea80f860) ·
+> [DispatchSemaphore — Medium](https://medium.com/@rahulsinghrajawat/dispatchsemaphore-in-swift-43d888d3724b) ·
+> [Little Book of Semaphores — PDF](https://greenteapress.com/semaphores/LittleBookOfSemaphores.pdf) ·
+> [Swift Concurrency Glossary](https://www.massicotte.org/concurrency-glossary)
+
 ---
 
 ## UI Internals
 
 - [ ] Layout Engine — how UIKit resolves constraints, `layoutSubviews` pass
 - [ ] AutoLayout internals — Cassowary algorithm, constraint solving
+
+> **Resources:**
+> [Demystifying iOS Layout — GC Tech](https://tech.gc.com/demystifying-ios-layout/) ·
+> [Оптимизация рендера — Habr](https://habr.com/ru/articles/647177/) ·
+> [Математические основы AutoLayout — YouTube](https://www.youtube.com/watch?v=-eGciYD9i3I) ·
+> [Верстка и AutoLayout — YouTube](https://www.youtube.com/watch?v=cICoVLM665Y) ·
+> [WWDC 2011 — UIKit Rendering](https://www.youtube.com/watch?v=Qusz9R39ndw)
 
 ---
 
@@ -158,10 +211,12 @@ flowchart TD
 - [ ] Cocoapods under the hood — workspace generation, `xcconfig` injection, dependency resolution
 - [ ] Tuist — project generation, `Project.swift`, modular workspace management
 
-**Resources**
-
-- [Static vs Dynamic Frameworks — EmergeTools](https://www.emergetools.com/blog/posts/static-vs-dynamic-frameworks-ios-discussion-chat-gpt)
-- [Static vs Dynamic Libs — YouTube](https://www.youtube.com/live/IqsKGyklmL0?si=_hoW4plFdZ41vVcz)
+> **Resources:**
+> [Разбираем iOS-приложение — Habr](https://habr.com/ru/companies/alfa/articles/858252/) ·
+> [Static vs Dynamic Library in iOS — Medium](https://pratheeshbennet.medium.com/static-library-vs-dynamic-library-in-ios-55478ed53a03) ·
+> [Static vs Dynamic Frameworks — EmergeTools](https://www.emergetools.com/blog/posts/static-vs-dynamic-frameworks-ios-discussion-chat-gpt) ·
+> [Static vs Dynamic Libs — YouTube](https://www.youtube.com/live/IqsKGyklmL0?si=_hoW4plFdZ41vVcz) ·
+> [Tuist Documentation](https://docs.tuist.io)
 
 ---
 
@@ -173,6 +228,11 @@ flowchart TD
 - [ ] Code signing — certificates, provisioning profiles, entitlements
 - [ ] Incremental builds and derived data
 
+> **Resources:**
+> [Building Faster in Xcode — WWDC 2018](https://developer.apple.com/videos/play/wwdc2018/408/) ·
+> [Managing Environments with xcconfig — NSHipster](https://nshipster.com/xcconfig/) ·
+> [Inside Code Signing — objc.io](https://www.objc.io/issues/17-security/inside-code-signing/)
+
 ---
 
 ## Performance & Debugging
@@ -183,6 +243,13 @@ flowchart TD
 - [ ] App startup optimization — pre-main time, static initializers, dylib loading
 - [ ] Retain cycle detection — `weak`, `unowned`, Instruments
 
+> **Resources:**
+> [Instruments — Apple Developer Tutorials](https://developer.apple.com/tutorials/instruments) ·
+> [Memory Leaks & Unit Tests — SwiftLee](https://www.avanderlee.com/swift/memory-leaks-unit-tests/) ·
+> [App Launch Time Optimization — SwiftLee](https://www.avanderlee.com/optimization/launch-time-performance-optimization/) ·
+> [Hardcore Debugging](https://blog.jacobstechtavern.com/p/hardcore-debugging) ·
+> [Impress at Interviews by Inspecting App Bundle](https://blog.jacobstechtavern.com/p/impress-at-job-interviews-by-decompiling)
+
 ---
 
 ## Security
@@ -192,6 +259,16 @@ flowchart TD
 - [ ] Biometric authentication — `LocalAuthentication` framework, Face ID / Touch ID
 - [ ] Certificate pinning — SPKI pinning, leaf pinning, intermediate CA pinning
 - [ ] Privacy Manifests — required reason APIs, `PrivacyInfo.xcprivacy`
+- [ ] iOS Sandbox — app container isolation
+
+> **Resources:**
+> [Sign in with Apple — Apple Docs](https://developer.apple.com/sign-in-with-apple/) ·
+> [Keychain Data Protection — Apple](https://support.apple.com/en-kz/guide/security/secb0694df1a/web) ·
+> [Restricting Keychain Accessibility — Apple Docs](https://developer.apple.com/documentation/security/restricting-keychain-item-accessibility) ·
+> [Certificate Check on iOS — StackOverflow](https://stackoverflow.com/questions/64737897/how-to-check-if-a-certificate-is-installed-and-trusted-on-ios) ·
+> [Privacy Manifests — Apple Docs](https://developer.apple.com/documentation/bundleresources/privacy_manifest_files) ·
+> [iOS Sandbox — Medium](https://medium.com/techiepedia/demystifying-ios-ipados-sandbox-with-swift-code-8c9222d19380) ·
+> [DeviceCheck — Apple Docs](https://developer.apple.com/documentation/devicecheck)
 
 ---
 

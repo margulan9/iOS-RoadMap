@@ -69,6 +69,16 @@ flowchart TD
 - [ ] POP (Protocol-Oriented Programming)
 - [ ] Declarative vs Imperative programming
 
+> **Resources:**
+> [Value Types and Reference Types in Swift](https://www.vadimbulavin.com/value-types-and-reference-types-in-swift/) ·
+> [Why can't Structs Inherit?](https://forums.swift.org/t/why-cant-structs-inherit-from-other-structs/3647) ·
+> [Why Are Stored Properties Not Allowed in Enums?](https://medium.com/@shobhakartiwari/why-are-stored-properties-not-allowed-in-enums-in-swift-31c27f0210ca) ·
+> [Closures — SwiftLee](https://www.avanderlee.com/swift/trailing-escaping-closures/) ·
+> [Extensions in Swift](https://www.swiftbysundell.com/articles/the-power-of-extensions-in-swift/) ·
+> [Error Handling](https://www.swiftbysundell.com/basics/error-handling/) ·
+> [POP Part 1 — Habr](https://habr.com/ru/articles/473798/) ·
+> [KISS, DRY, YAGNI, SOLID — Habr](https://habr.com/en/companies/itelma/articles/546372/)
+
 ---
 
 ## UI Basics
@@ -81,12 +91,22 @@ flowchart TD
 - [ ] Navigation — `UINavigationController`, `UITabBarController`, push/pop/present
 - [ ] `UIGestureRecognizer` — tap, swipe, pinch, pan
 
+> **Resources:**
+> [Application Life Cycle in iOS](https://manasaprema04.medium.com/application-life-cycle-in-ios-f7365d8c1636) ·
+> [View Controller Lifecycle](https://guides.codepath.com/ios/View-Controller-Lifecycle) ·
+> [A Conceptual Guide to AutoLayout](https://medium.com/compass-true-north/a-conceptual-guide-to-auto-layout-e41d7a0c4c2b) ·
+> [UIGestureRecognizer — Yandex Maps](https://medium.com/yandex-maps-mobile/uigesturerecognizer-tutorial-83f2128e479d) ·
+> [UIKit — про UI? — Habr](https://habr.com/ru/companies/skyeng/articles/591423/)
+
 ---
 
 ## Data
 
 - [ ] `UserDefaults` — storing and reading simple values
 - [ ] Property List (`.plist`) — structure, reading, writing
+
+> **Resources:**
+> [Как хранить данные в iOS: UserDefaults, Keychain — Habr](https://habr.com/en/companies/redmadrobot/articles/730316/)
 
 ---
 
