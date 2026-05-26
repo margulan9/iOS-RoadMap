@@ -10,7 +10,7 @@
 ## Topic Map
 
 ```mermaid
-flowchart TD
+flowchart LR
     START([ Start Here ]) --> SB
 
     subgraph SB["Swift Basics"]

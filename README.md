@@ -8,7 +8,7 @@ Designed for new learners, juniors, and mid-level developers who want a clear pa
 ## Learning Path
 
 ```mermaid
-flowchart TD
+flowchart LR
     L1["Level 1 · Foundation\nSwift Basics · UIKit · Data · Git"]
     L2["Level 2 · Core iOS\nNetworking · Persistence · Architecture · Testing"]
     L3["Level 3 · Intermediate\nMemory · Concurrency · Patterns · Combine"]

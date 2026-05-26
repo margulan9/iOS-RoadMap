@@ -10,7 +10,7 @@
 ## Topic Map
 
 ```mermaid
-flowchart TD
+flowchart LR
     PREV([ Level 4 ]) --> CICD
 
     subgraph CICD["CI/CD & Deployment"]

@@ -10,7 +10,7 @@
 ## Topic Map
 
 ```mermaid
-flowchart TD
+flowchart LR
     PREV([ Level 3 ]) --> SWI
 
     subgraph SWI["Swift Internals"]

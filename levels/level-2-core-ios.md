@@ -10,7 +10,7 @@
 ## Topic Map
 
 ```mermaid
-flowchart TD
+flowchart LR
     PREV([ Level 1 ]) --> SWD
 
     subgraph SWD["Swift Deeper"]
