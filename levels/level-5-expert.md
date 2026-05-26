@@ -41,13 +41,13 @@ flowchart LR
         pl4 --> pl5["Deep Linking & Universal Links"]
     end
 
-    subgraph A11Y["Accessibility"]
+    subgraph ACCS["Accessibility"]
         direction TB
         ac1["VoiceOver & Accessibility Labels"] --> ac2["WCAG 2.1 Compliance"]
         ac2 --> ac3["Dynamic Type · Color Contrast · Touch Targets"]
     end
 
-    subgraph I18N["Localization"]
+    subgraph LOCA["Localization"]
         direction TB
         l1["String Catalogs (.xcstrings)"] --> l2["RTL Language Support"]
         l2 --> l3["Locale-Aware Formatting — dates · numbers · currency"]
@@ -59,7 +59,7 @@ flowchart LR
         sd2 --> sd3["Large Codebase Modular Architecture\nfeature modules · shared frameworks · dependency graph"]
     end
 
-    CICD --> ASW --> PADV --> PLAT --> A11Y --> I18N --> SYS --> DONE([ Expert ])
+    CICD --> ASW --> PADV --> PLAT --> ACCS --> LOCA --> SYS --> DONE([ Expert ])
 
     style PREV fill:#FF3B30,color:#fff,stroke:#C9190B
     style DONE fill:#AF52DE,color:#fff,stroke:#8944AB

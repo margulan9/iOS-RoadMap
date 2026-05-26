@@ -193,4 +193,8 @@ flowchart LR
 
 ---
 
+---
+
+> Completing Levels 1 and 2 puts you in a solid position to apply for **internship** or **junior iOS developer** roles. Well done — keep going.
+
 **Next:** [Level 3 — Intermediate →](level-3-intermediate.md)
