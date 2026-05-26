@@ -2,13 +2,7 @@
 
 # 📱 iOS Developer RoadMap
 
-![Swift](https://img.shields.io/badge/Swift-5.9+-F05138?style=for-the-badge&logo=swift&logoColor=white)
-![Xcode](https://img.shields.io/badge/Xcode-15+-147EFB?style=for-the-badge&logo=xcode&logoColor=white)
-![Platform](https://img.shields.io/badge/Platform-iOS%2016+-000000?style=for-the-badge&logo=apple&logoColor=white)
-![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-brightgreen?style=for-the-badge)
-![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)
-
-**A structured, visual learning path from zero to expert iOS developer.**
+A structured, visual learning path from zero to solid iOS developer.
 Designed for new learners, juniors, and mid-level developers who want a clear path forward.
 
 [🚀 Start Here](#-level-1--foundation) · [📚 Resources](resources.md) · [🤝 Contributing](#-contributing)
@@ -57,15 +51,15 @@ No prior Swift or mobile experience required.
 
 | # | Level | Focus Areas | What You'll Build | Time Estimate |
 |---|-------|-------------|-------------------|---------------|
-| 1 | 🟢 **Foundation** | Swift basics · UIKit · Data · Git | Your first iOS app | 4–8 weeks |
-| 2 | 🔵 **Core iOS** | Networking · Persistence · Architecture · Testing | Production-ready apps | 6–10 weeks |
-| 3 | 🟡 **Intermediate** | Memory · Concurrency · Design Patterns · Combine | Reliable, well-structured code | 8–12 weeks |
-| 4 | 🔴 **Advanced** | Internals · Sync Primitives · Tooling · Security | Deep iOS understanding | 10–16 weeks |
-| 5 | 🟣 **Expert** | CI/CD · Platform · Accessibility · Localization · System Design | Engineer at scale | Ongoing |
+| 1 | **Foundation** | Swift basics · UIKit · Data · Git | Your first iOS app | 4–8 weeks |
+| 2 | **Core iOS** | Networking · Persistence · Architecture · Testing | Production-ready apps | 6–10 weeks |
+| 3 | **Intermediate** | Memory · Concurrency · Design Patterns · Combine | Reliable, well-structured code | 8–12 weeks |
+| 4 | **Advanced** | Internals · Sync Primitives · Tooling · Security | Deep iOS understanding | 10–16 weeks |
+| 5 | **Expert** | CI/CD · Platform · Accessibility · Localization · System Design | Engineer at scale | Ongoing |
 
 ---
 
-## 🟢 Level 1 — Foundation
+## Level 1 — Foundation
 
 > **Goal:** Build and ship your first iOS app to a simulator.
 
@@ -84,7 +78,7 @@ No prior Swift or mobile experience required.
 
 ---
 
-## 🔵 Level 2 — Core iOS
+## Level 2 — Core iOS
 
 > **Goal:** Ship production-ready apps with real data and solid architecture.
 
@@ -105,7 +99,7 @@ No prior Swift or mobile experience required.
 
 ---
 
-## 🟡 Level 3 — Intermediate
+## Level 3 — Intermediate
 
 > **Goal:** Write code that performs, scales, and doesn't surprise you.
 
@@ -124,7 +118,7 @@ No prior Swift or mobile experience required.
 
 ---
 
-## 🔴 Level 4 — Advanced
+## Level 4 — Advanced
 
 > **Goal:** Understand iOS from the inside out.
 
@@ -143,7 +137,7 @@ No prior Swift or mobile experience required.
 
 ---
 
-## 🟣 Level 5 — Expert
+## Level 5 — Expert
 
 > **Goal:** Engineer at scale. Design, deliver, and ship to the world.
 
